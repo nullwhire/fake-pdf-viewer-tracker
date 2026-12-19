@@ -54,6 +54,7 @@ index-newproject.vercel.app
 jornaldapraia.net
 jqxzeo.sbs
 karrasconsulting.net
+lawprojnow.vercel.app
 liveemeetingzooom.com
 luredout.com
 luxfab.luxe
