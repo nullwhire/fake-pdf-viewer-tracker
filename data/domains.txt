@@ -38,6 +38,7 @@ fllicensehealthpdf-viewer.vercel.app
 floridahealth-gamma.vercel.app
 floridahealth-plum.vercel.app
 floridahelath-theta.vercel.app
+fmclassicos.com
 gm.cvouab.com
 hameem.net
 heallthlicensepdf-viewer.vercel.app
